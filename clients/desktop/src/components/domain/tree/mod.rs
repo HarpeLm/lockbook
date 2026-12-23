@@ -807,7 +807,6 @@ fn paint_row(
     let resp = paint_tree_file_row(ui, t, name, icon, chrome, id, paint_rect, hit_rect, |r| {
         r.pinned(pinned)
             .shared(is_shared)
-            .active_users(ready.workspace.active_users(row.id))
             .sync_dot(sync_dot)
             .sense(Sense::click_and_drag())
     });
